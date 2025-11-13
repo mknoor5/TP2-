@@ -1,0 +1,45 @@
+/* user Update */
+
+/* Root background */
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #abbaab);
+}
+
+/* Titles */
+.title-label {
+    -fx-text-fill: #2c3e50;
+    -fx-font-weight: bold;
+}
+.subtitle-label {
+    -fx-text-fill: #34495e;
+}
+
+/* Static labels */
+.static-label {
+    -fx-text-fill: #555;
+}
+
+/* Dynamic labels */
+.dynamic-label {
+    -fx-text-fill: #2c3e50;
+}
+
+/* Green buttons */
+.btn-green {
+    -fx-background-color: #758c75;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+}
+.btn-green:hover {
+    -fx-background-color: #596b59;
+}
+
+/* Yellow button */
+.btn-yellow {
+    -fx-background-color: #f2d58c;
+    -fx-text-fill: black;
+    -fx-background-radius: 8;
+}
+.btn-yellow:hover {
+    -fx-background-color: #e8c469;
+}

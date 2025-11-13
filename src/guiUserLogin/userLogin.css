@@ -1,0 +1,48 @@
+/* userLogin.css */
+
+/* Root background */
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #abbaab);
+}
+
+/* Title labels */
+.title-label {
+    -fx-text-fill: #2c3e50;
+    -fx-font-weight: bold;
+}
+.subtitle-label {
+    -fx-text-fill: #34495e;
+}
+
+/* Instructions */
+.instruction-label {
+    -fx-text-fill: #555;
+}
+
+/* TextFields */
+.input-field {
+    -fx-background-color: white;
+    -fx-border-color: #3498db;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 5;
+}
+
+/* Buttons */
+.btn-green {
+    -fx-background-color: #758c75;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+}
+.btn-green:hover {
+    -fx-background-color: #596b59;
+}
+
+.btn-yellow {
+    -fx-background-color: #f2d58c;
+    -fx-text-fill: black;
+    -fx-background-radius: 8;
+}
+.btn-yellow:hover {
+    -fx-background-color: #e8c469;
+}

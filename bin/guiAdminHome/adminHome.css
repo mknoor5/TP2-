@@ -1,0 +1,77 @@
+
+/* Background */
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #abbaab);
+}
+
+/* Titles */
+.page-title {
+    -fx-text-fill: #2c3e50;
+    -fx-font-weight: bold;
+}
+.user-details {
+    -fx-text-fill: #34495e;
+}
+
+/* System status labels */
+.status-label {
+    -fx-text-fill: #555;
+}
+
+/* Invitations */
+.invitation-title {
+    -fx-text-fill: #2c3e50;
+    -fx-font-weight: bold;
+}
+.invitation-label {
+    -fx-text-fill: #555;
+}
+
+/* Text field */
+.text-field-rounded {
+    -fx-background-color: white;
+    -fx-border-color: #3498db;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 5;
+}
+
+/* ComboBox */
+.combo-rounded {
+    -fx-background-color: white;
+    -fx-border-color: #3498db;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 3;
+}
+
+
+/* Blue buttons */
+.btn-blue {
+    -fx-background-color: #5377b2;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+}
+.btn-blue:hover {
+    -fx-background-color: #9bb8c9;
+}
+
+/* Green buttons */
+.btn-green {
+    -fx-background-color: #a3d8a7;
+    -fx-text-fill: black;
+    -fx-background-radius: 8;
+}
+.btn-green:hover {
+    -fx-background-color: #9ace9e;
+}
+
+/* Yellow buttons */
+.btn-yellow {
+    -fx-background-color: #e8c469;
+    -fx-text-fill: black;
+    -fx-background-radius: 8;
+}
+.btn-yellow:hover {
+    -fx-background-color: #f2d58c;
+}

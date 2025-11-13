@@ -1,0 +1,36 @@
+/* NewAccount.css */
+
+/* ===== TextFields ===== */
+.input-field {
+    -fx-background-color: white;
+    -fx-border-color: #3498db;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 5;
+}
+
+/* ===== Buttons ===== */
+
+/* Green (Setup) Button */
+.green-btn {
+    -fx-background-color: #596b59;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-padding: 6 12;
+}
+.green-btn:hover {
+    -fx-background-color: #758c75;
+    -fx-text-fill: white;
+}
+
+/* Yellow (Quit) Button */
+.yellow-btn {
+    -fx-background-color: #e8c469;
+    -fx-text-fill: black;
+    -fx-background-radius: 8;
+    -fx-padding: 6 12;
+}
+.yellow-btn:hover {
+    -fx-background-color: #f2d58c;
+    -fx-text-fill: black;
+}

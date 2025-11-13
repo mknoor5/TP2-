@@ -1,0 +1,53 @@
+/* FirstAdmin.css */
+
+/* Root background */
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #abbaab);
+}
+
+/* Titles */
+.title-label {
+    -fx-text-fill: #2c3e50;
+    -fx-font-weight: bold;
+}
+.subtitle-label {
+    -fx-text-fill: #34495e;
+}
+
+/* Instruction labels */
+.instruction-label {
+    -fx-text-fill: #555;
+}
+.error-label {
+    -fx-text-fill: red;
+}
+
+/* TextFields */
+.input-field {
+    -fx-background-color: white;
+    -fx-border-color: #3498db;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 5;
+}
+
+/* Buttons */
+.primary-btn {
+    -fx-background-color: #758c75;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+}
+.primary-btn:hover {
+    -fx-background-color: #596b59;
+    -fx-text-fill: white;
+}
+
+.quit-btn {
+    -fx-background-color: #f2d58c;
+    -fx-text-fill: black;
+    -fx-background-radius: 8;
+}
+.quit-btn:hover {
+    -fx-background-color: #e8c469;
+    -fx-text-fill: black;
+}

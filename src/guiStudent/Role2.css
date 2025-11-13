@@ -1,0 +1,48 @@
+/* Role2.css */
+
+/* Background */
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #abbaab);
+}
+
+/* Account Update Button (green) */
+.update-btn {
+    -fx-background-color: #a3d8a7;
+    -fx-text-fill: black;
+    -fx-background-radius: 8;
+    -fx-border-color: #ffffff;
+    -fx-border-radius: 8;
+    -fx-border-width: 2;
+    -fx-font-size: 16px;
+}
+.update-btn:hover {
+    -fx-background-color: #9ace9e;
+}
+
+/* Logout Button (green-gray) */
+.logout-btn {
+    -fx-background-color: #758c75;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #ffffff;
+    -fx-border-radius: 8;
+    -fx-border-width: 2;
+    -fx-font-size: 16px;
+}
+.logout-btn:hover {
+    -fx-background-color: #596b59;
+}
+
+/* Quit Button (yellow) */
+.quit-btn {
+    -fx-background-color: #e8c469;
+    -fx-text-fill: black;
+    -fx-background-radius: 8;
+    -fx-border-color: #ffffff;
+    -fx-border-radius: 8;
+    -fx-border-width: 2;
+    -fx-font-size: 16px;
+}
+.quit-btn:hover {
+    -fx-background-color: #f2d58c;
+}
